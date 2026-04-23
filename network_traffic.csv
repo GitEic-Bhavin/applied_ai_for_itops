@@ -1,0 +1,9 @@
+origin,destination,payload_kb
+LB,WS1,120
+LB,WS2,450
+WS1,DB,110
+WS2,DB,480
+LB,WS2,510
+WS2,DB,495
+LB,WS1,130
+WS1,DB,115
